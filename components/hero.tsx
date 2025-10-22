@@ -7,7 +7,7 @@ const Hero = () => {
 	const [visible, setVisible] = useState(true);
 	return (
 		<View
-			className="p-4 rounded-lg mb-2 "
+			className="p-4 rounded-lg mb-4 "
 			style={{ backgroundColor: '#00B383' }}
 		>
 			<View className="flex-row justify-between mb-2">
